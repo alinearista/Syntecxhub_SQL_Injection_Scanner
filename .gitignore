@@ -1,10 +1,11 @@
+
 # Virtual environment
 .venv/
 venv/
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
 
 # Environment variables and secrets
 .env
@@ -18,10 +19,22 @@ __pycache__/
 
 # Local databases
 *.db
+*.sqlite
 *.sqlite3
 
 # Generated reports
-reports/*.json
+reports/*
+!reports/.gitkeep
 
 # IDE settings
 .vscode/
+.idea/
+
+# Code coverage reports
+.coverage
+.coverage.*
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
